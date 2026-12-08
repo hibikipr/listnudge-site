@@ -37,7 +37,7 @@
 <main>
   <a class="back" href="index.html">← ListNudge</a>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: July 20, 2026</p>
+  <p class="updated">Last updated: December 8, 2026</p>
 
   <div class="tldr">
     <p><strong>The short version:</strong> ListNudge has no account of its own — it uses your
@@ -51,6 +51,9 @@
   Apple's CloudKit. Lists you choose to share are visible only to the people you invite, using
   Apple's standard CloudKit sharing. We don't run a server of our own, and we never receive a
   copy of your data.</p>
+  <p>On a shared list, the people you invite can see the display name you choose in the app,
+  which items you added, checked off, or assigned, and, only if you tap "I'm shopping", the name
+  of the store you're at.</p>
 
   <h2>No account, no login</h2>
   <p>ListNudge doesn't ask you to create an account. Your identity within a shared list comes
@@ -60,20 +63,28 @@
   <h2>Location</h2>
   <p>With your permission, ListNudge uses your device's location to notify you when you're near
   a store you've added to the Nearby tab. This happens entirely on your device — your location
-  is never sent to us. You can turn this off at any time in iOS Settings or in the app's own
-  settings.</p>
+  is never sent to us, and it is never shared with the people on your lists. You can turn this
+  off at any time in iOS Settings or in the app's own settings.</p>
+  <p>The map and store search on the Nearby tab use Apple Maps, which receives the map area
+  you're looking at and any store name you search for, under Apple's privacy policy.</p>
 
   <h2>Siri &amp; Shortcuts</h2>
-  <p>Adding items with Siri is handled entirely by Apple's on-device Siri and App Intents
-  frameworks. We don't receive audio, transcripts, or any record of what you asked Siri to do.</p>
+  <p>Siri and Shortcuts requests are handled by Apple's Siri and App Intents frameworks. We don't
+  receive audio, transcripts, or any record of what you asked Siri to do. On iOS 27 and later,
+  your lists and items are also added to your device's Spotlight index so Siri can find them;
+  that index stays on your device.</p>
 
   <h2>Notifications</h2>
-  <p>Store-proximity alerts are scheduled locally on your device or delivered via Apple Push
-  Notification service purely to wake the app for a sync — never with any content we control.</p>
+  <p>Store-proximity alerts are created on your device. Alerts about your household, such as
+  "Sam is at Green St Market" or "Sam assigned you milk", are either created on your
+  device or sent by Apple's iCloud push service, and contain only the person's display name and
+  the store, item, or list name. The app also receives silent pushes from iCloud that wake it to
+  sync. None of these pass through a server of ours.</p>
 
   <h2>Third parties</h2>
   <p>There are no third-party SDKs, ad networks, or analytics services in the app. The only
-  third party involved at all is Apple, for iCloud sync/sharing, Siri, and push notifications,
+  third party involved at all is Apple, for iCloud sync/sharing, Siri, Apple Maps, and push
+  notifications,
   governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's privacy
   policy</a>.</p>
 
