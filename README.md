@@ -6,7 +6,7 @@ the `townsville.cc` Cloudflare zone, HTTPS enforced).
 
 - `index.html` — landing page (also the App Store **Support URL**)
 - `privacy.html` — privacy policy (also the App Store **Privacy Policy URL**)
-- `assets/` — app icon, three screenshots (`lists-home`, `list-detail`, `nearby`), and the
+- `assets/` — app icon, five screenshots (`lists-home`, `list-detail`, `nearby`, `meals-plan`, `meals-recipes`), and the
   promo video with its poster frame
 - The hero's two-phone sync demo is plain HTML/CSS/JS inside `index.html`; it doesn't use
   screenshots
