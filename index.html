@@ -326,6 +326,10 @@
     box-shadow: 0 16px 40px rgba(42,39,35,.18);
   }
   @media (max-width: 760px) { .pillar-grid { grid-template-columns: 1fr; } }
+  .pillar.sidecar { margin-top: var(--space-md); }
+  .pillar.sidecar ul { color: var(--sub); font-size: 15.5px; line-height: 1.6; margin: 10px 0 0; padding-left: 1.2em; }
+  .pillar.sidecar li + li { margin-top: 6px; }
+  .pillar.sidecar a { color: var(--accent-deep); font-weight: 600; }
 
   /* ---- Secondary strip ---- */
   .also-strip {
@@ -509,6 +513,18 @@
           <img src="assets/meals-recipes.jpg" alt="The Meals tab on Recipes: a photo grid of recipes such as arroz con gandules and lemon herb salmon, each with an Add to list button" width="600" height="1304" loading="lazy" decoding="async">
         </div>
       </div>
+    </div>
+
+    <div class="pillar sidecar">
+      <span class="kicker">🧩 For your server</span>
+      <h3>Extras for Mealie: mealie-sidecar</h3>
+      <p><a href="https://github.com/hibikipr/mealie-sidecar" rel="noopener">mealie-sidecar</a> is a free, open-source companion we built for the Meals tab. It runs as one small Docker container next to your Mealie server, talks to it only through Mealie's API, and never changes Mealie itself. You don't need it to use ListNudge.</p>
+      <ul>
+        <li><strong>Auto-tagging:</strong> every hour, gives untagged recipes a category and tags such as protein, cuisine, cooking time and diet, picked by an AI model from a list you control. These are the tags ListNudge's recipe filters use.</li>
+        <li><strong>Recipe pictures:</strong> makes a photo of the plated dish with FLUX on a Mac you host. This is the service behind ListNudge's "New picture" button, and it can also fill in recipes that have no picture.</li>
+        <li><strong>Faster Mealie AI:</strong> a small pass-through that turns off "thinking" on local Ollama models, so Mealie's photo import and ingredient parser answer in seconds instead of timing out.</li>
+      </ul>
+      <p>Setup instructions are in the <a href="https://github.com/hibikipr/mealie-sidecar#quick-start" rel="noopener">repository's README</a>.</p>
     </div>
 
     <div class="also-strip">
